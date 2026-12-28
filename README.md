@@ -35,6 +35,40 @@
       <p><code>Go</code> <code>React</code> <code>PostgreSQL</code> <code>React Native</code> <code>OpenAI</code></p>
     </td>
     <td width="50%" valign="top">
+      <h4><a href="https://intpos.biz">INT POS</a></h4>
+      <p>Point of sale and shop management for cafés, kiosks and retail shops.</p>
+      <ul>
+        <li>Checkout, tables, inventory, staff attendance and memberships</li>
+        <li>Mobile POS app with receipt printing, plus a web back office</li>
+        <li>Subscription plans, device pairing and Excel product import</li>
+      </ul>
+      <p><code>Go</code> <code>React</code> <code>PostgreSQL</code> <code>React Native</code> <code>Stripe</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://jvm.jeyaspices.com">JVM Market</a></h4>
+      <p>Online butcher and frozen food store with delivery in Singapore.</p>
+      <ul>
+        <li>Weight-based ordering with real prices per kg</li>
+        <li>Back office for products, promotions, suppliers and reports</li>
+        <li>Recipes, membership, and apps for shoppers and staff</li>
+      </ul>
+      <p><code>Go</code> <code>React</code> <code>PostgreSQL</code> <code>React Native</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://jeyaspices.com">Jeya Spices</a></h4>
+      <p>Online store for a Singapore spice brand, custom-built to replace its Shopify shop.</p>
+      <ul>
+        <li>Fast storefront with cached catalogue and recipe content</li>
+        <li>Card and PayNow checkout</li>
+        <li>Admin panel for products, orders, pages and media</li>
+      </ul>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Drizzle</code> <code>Stripe</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h4><a href="https://halalfile.co">HalalFile</a></h4>
       <p>Halal certificate management platform for food businesses and halal agencies in Singapore.</p>
       <ul>
