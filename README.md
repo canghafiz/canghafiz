@@ -81,16 +81,20 @@
   </tr>
 </table>
 
-### Open-source projects
+### Open-source project
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [xsell-backend](https://github.com/canghafiz/xsell-backend) | REST API for a second-hand goods marketplace | Go, PostgreSQL, JWT |
-| [xsell-frontend](https://github.com/canghafiz/xsell-frontend) | Marketplace web app for the XSELL API | Next.js, TypeScript |
-| [social-media-restful-api](https://github.com/canghafiz/social-media-restful-api) | Social media API with a layered controller → service → data design | NestJS, TypeScript, Prisma |
-| [lampung-trip](https://github.com/canghafiz/lampung-trip) | Tourism and villa booking web app with admin roles ([live demo](https://lampungtrip.netlify.app/)) | Vue.js, Go |
-| [bacaku](https://github.com/canghafiz/bacaku) | Digital library app with reviews, favorites and an in-app PDF reader | Flutter, Riverpod, Firebase |
-| [live-chat](https://github.com/canghafiz/live-chat) | WhatsApp-style chat app with group chats, voice notes and voice/video calls | Flutter, Bloc, Firebase, Agora |
+<a href="https://github.com/canghafiz/sport-center"><img src="https://raw.githubusercontent.com/canghafiz/sport-center/main/tangkapan/stadion.jpg" alt="Sport Center: building a football stadium in 3D" width="100%"></a>
+
+#### [Sport Center](https://github.com/canghafiz/sport-center)
+
+A 3D desktop game for building your own football and futsal centre.
+
+- Build stadiums, sports halls, changing rooms and cafés, down to the walls, doors and roofs
+- Stands with up to three tiers, 16 stand roof types and around 50 seat patterns
+- Design a club badge and place it on stands, pitch, scoreboard and flags
+- [Download for Windows](https://github.com/canghafiz/sport-center/releases/latest) (game text is in Indonesian)
+
+`JavaScript` `Three.js` `Electron`
 
 ### Tech stack
 
